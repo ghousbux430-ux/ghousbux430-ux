@@ -1,6 +1,6 @@
 <!-- Profile README for ghousbux430-ux -->
 
-<img src="https://raw.githubusercontent.com/ghousbux430-ux/ghousbux430-ux/main/download.png" alt="logo" />
+<!-- <img src="https://raw.githubusercontent.com/ghousbux430-ux/ghousbux430-ux/main/download.png" alt="logo" /> -->
 
 <h1 align="center">Hi 👋, I'm Ghous Bux</h1>
 <h3 align="center">A Passionate Full-Stack Developer from Pakistan 🚀</h3>
